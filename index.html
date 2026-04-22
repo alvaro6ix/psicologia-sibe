@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sibe | Evelyn Sibelle Luna Zamora – Psicología & Regularización</title>
+    <meta name="description" content="Terapias psicológicas profesionales presenciales y en línea en Calimaya. Clases de regularización para preescolar y primaria. Transformando Mentes, Construyendo Futuros.">
+    <meta name="keywords" content="terapia psicológica Calimaya, Evelyn Sibelle Luna Zamora, psicología en línea, clases de regularización, preescolar, primaria, Estado de México">
+    <meta name="geo.region" content="MX-MEX"/>
+    <meta name="geo.placename" content="Calimaya"/>
+    <meta name="geo.position" content="19.1667;-99.6167"/>
+    <meta name="ICBM" content="19.1667, -99.6167"/>
+    <meta property="og:title" content="Sibe – Psicología & Regularización"/>
+    <meta property="og:description" content="Terapias psicológicas profesionales y clases de regularización en Calimaya, Estado de México."/>
+    <meta property="og:type" content="website"/>
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"HealthAndBeautyBusiness","name":"Sibe Psicoterapia & Regularización","address":{"@type":"PostalAddress","streetAddress":"52224 La Concepción Coatipac","addressLocality":"Calimaya","addressRegion":"Estado de México","addressCountry":"MX"},"telephone":"+527201030871","priceRange":"$$"}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ============================================================
+         SPLASH SCREEN – auto-dismiss (no button)
+         Canvas particles run here too (splash-canvas)
+    ============================================================ -->
+    <div id="splash" class="splash">
+        <canvas id="splash-canvas"></canvas>
+        <div class="splash-content">
+            <!-- ICON next to brand name — becomes the "logo" -->
+            <div class="splash-logo-row">
+                <div class="splash-icon-ring">
+                    <i class="ri-mental-health-line"></i>
+                </div>
+                <h1 class="splash-brand">Sibelle</h1>
+            </div>
+            <p class="splash-tagline">Transformando Mentes, Construyendo Futuros</p>
+            <div class="splash-progress">
+                <div class="splash-bar" id="splash-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================
+         MAIN SITE
+    ============================================================ -->
+    <div id="main-site" class="main-site hidden">
+
+        <!-- Canvas BG – particles that move FROM PAGE LOAD -->
+        <canvas id="bg-canvas" class="bg-canvas"></canvas>
+
+        <!-- NAVBAR -->
+        <header class="navbar" id="navbar">
+            <div class="container nav-container">
+                <!-- Logo: icon + text -->
+                <a href="#inicio" class="logo">
+                    <div class="logo-icon"><i class="ri-mental-health-line"></i></div>
+                    <span class="logo-text">Sibelle</span>
+                </a>
+                <nav class="nav-links" id="nav-links">
+                    <a href="#inicio" class="nav-item">Inicio</a>
+                    <a href="#servicios" class="nav-item">Servicios</a>
+                    <a href="#nosotros" class="nav-item">Nosotros</a>
+                    <a href="#contacto" class="nav-item">Contacto</a>
+                </nav>
+                <div class="nav-actions">
+                    <button class="theme-toggle" id="theme-toggle" aria-label="Cambiar tema">
+                        <i class="ri-moon-fill moon-ic"></i>
+                        <i class="ri-sun-fill sun-ic"></i>
+                    </button>
+                    <button class="menu-btn" id="menu-btn" aria-label="Menú">
+                        <span></span><span></span><span></span>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <!-- ===== HERO ===== -->
+            <section id="inicio" class="hero">
+                <div class="container hero-grid">
+                    <div class="hero-text reveal-left">
+                        <div class="badge animate-badge"><i class="ri-shield-check-fill"></i> Atención Profesional</div>
+                        <h1 class="hero-h1">
+                            <span class="word-reveal">Transformando</span>
+                            <span class="word-reveal delay-1">Mentes,</span><br>
+                            <span class="word-reveal gradient-text delay-2">Construyendo</span>
+                            <span class="word-reveal gradient-text delay-3">Futuros</span>
+                        </h1>
+                        <p class="hero-sub reveal-fade delay-2">Encuentra el equilibrio emocional y el apoyo académico que necesitas. Terapias psicológicas y clases de regularización diseñadas para tu bienestar integral.</p>
+                        <div class="hero-ctas reveal-fade delay-3">
+                            <a href="https://wa.me/527201030871" class="btn-glow" target="_blank">
+                                <i class="ri-whatsapp-line"></i> Agenda tu Cita
+                            </a>
+                            <a href="#servicios" class="btn-ghost">
+                                Conoce Más <i class="ri-arrow-right-line"></i>
+                            </a>
+                        </div>
+                        <div class="hero-stats reveal-fade delay-4">
+                            <div class="stat"><span class="stat-num" data-target="100">0</span>%<div class="stat-lbl">Compromiso</div></div>
+                            <div class="stat-divider"></div>
+                            <div class="stat"><span class="stat-num" data-target="50">0</span>+<div class="stat-lbl">Sesiones</div></div>
+                            <div class="stat-divider"></div>
+                            <div class="stat"><span class="stat-num" data-target="5">0</span><div class="stat-lbl">Años Exp.</div></div>
+                        </div>
+                    </div>
+                    <div class="hero-visual reveal-right">
+                        <div class="orb-scene">
+                            <div class="orb orb-main"></div>
+                            <div class="orb orb-ring1"></div>
+                            <div class="orb orb-ring2"></div>
+                            <div class="glass-hero-card">
+                                <i class="ri-brain-line hero-card-icon"></i>
+                                <div class="glass-hero-info">
+                                    <strong>Evelyn Sibelle Luna Zamora</strong>
+                                    <span>Psicóloga & Maestra en Ciencias</span>
+                                </div>
+                            </div>
+                            <div class="pill pill-1"><i class="ri-mental-health-fill"></i> Terapia</div>
+                            <div class="pill pill-2"><i class="ri-book-read-fill"></i> Regularización</div>
+                            <div class="pill pill-3"><i class="ri-heart-pulse-fill"></i> Bienestar</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="scroll-hint"><div class="scroll-line"></div></div>
+            </section>
+
+            <!-- ===== SERVICES ===== -->
+            <section id="servicios" class="services section-padding bg-alt">
+                <div class="container">
+                    <div class="section-head reveal-up">
+                        <span class="section-pill">Servicios</span>
+                        <h2>Lo que <span class="gradient-text">Ofrezco</span></h2>
+                        <p>Soluciones profesionales para tu bienestar emocional y el éxito académico de tus hijos.</p>
+                    </div>
+                    <div class="cards-grid">
+                        <article class="service-card reveal-up delay-1">
+                            <div class="card-shine"></div>
+                            <div class="card-bg-icon"><i class="ri-user-heart-line"></i></div>
+                            <div class="card-inner">
+                                <div class="card-badge-top">Presencial &amp; En Línea</div>
+                                <div class="service-icon"><i class="ri-user-heart-line"></i></div>
+                                <h3>Terapia Psicológica</h3>
+                                <p>Acompañamiento profesional para afrontar y superar retos emocionales, de conducta y bienestar mental para cualquier persona.</p>
+                                <ul class="feat-list">
+                                    <li><i class="ri-check-double-line"></i> Sesiones individuales y de pareja</li>
+                                    <li><i class="ri-check-double-line"></i> Modalidad presencial o videollamada</li>
+                                    <li><i class="ri-check-double-line"></i> Ambiente confidencial y seguro</li>
+                                </ul>
+                                <div class="card-price"><span>desde</span><strong>$300</strong><em>/ hora</em></div>
+                                <a href="https://wa.me/527201030871" class="card-cta" target="_blank"><i class="ri-whatsapp-line"></i> Agendar Sesión</a>
+                            </div>
+                        </article>
+                        <article class="service-card featured reveal-up delay-2">
+                            <div class="card-shine"></div>
+                            <div class="card-bg-icon"><i class="ri-graduation-cap-line"></i></div>
+                            <div class="card-inner">
+                                <div class="card-badge-top popcolor">Preescolar &amp; Primaria</div>
+                                <div class="service-icon"><i class="ri-graduation-cap-line"></i></div>
+                                <h3>Clases de Regularización</h3>
+                                <p>Apoyo académico dinámico y personalizado para que los niños alcancen su máximo potencial y avancen con confianza.</p>
+                                <ul class="feat-list">
+                                    <li><i class="ri-check-double-line"></i> Lunes a Viernes · 3:00 – 5:00 pm</li>
+                                    <li><i class="ri-check-double-line"></i> Grupos reducidos y atención individual</li>
+                                    <li><i class="ri-check-double-line"></i> Metodología lúdica y motivadora</li>
+                                </ul>
+                                <div class="card-price-dual">
+                                    <div><strong>$80</strong><em>/ 2 hrs</em></div>
+                                    <div class="sep">·</div>
+                                    <div><strong>$400</strong><em>/ semana</em></div>
+                                </div>
+                                <a href="https://wa.me/527201030871" class="card-cta accent-cta" target="_blank"><i class="ri-whatsapp-line"></i> Inscribir Ahora</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== ABOUT ===== -->
+            <section id="nosotros" class="about section-padding">
+                <div class="container about-grid">
+                    <div class="about-visual reveal-left">
+                        <div class="about-orb-wrap">
+                            <div class="about-avatar"><i class="ri-nurse-line"></i></div>
+                            <div class="about-orb-ring"></div>
+                            <div class="about-badge ab1"><i class="ri-medal-fill"></i> Cédula 14336444</div>
+                            <div class="about-badge ab2"><i class="ri-star-fill"></i> Profesional Certificada</div>
+                        </div>
+                    </div>
+                    <div class="about-text reveal-right">
+                        <span class="section-pill">Nosotros</span>
+                        <h2>Conoce a tu <span class="gradient-text">Profesional</span></h2>
+                        <h3 class="prof-name">Evelyn Sibelle Luna Zamora</h3>
+                        <p class="prof-ced"><i class="ri-award-fill"></i> Lic. en Psicología · Cédula: <strong>14336444</strong></p>
+                        <p class="prof-ced" style="margin-top:-1rem;"><i class="ri-bookmark-star-fill"></i> Mtra. en Ciencias de la Comunicación · Cédula: <strong>15385143</strong></p>
+                        <p>Con dedicación profunda y un enfoque humano, ofrezco un espacio seguro donde cada persona puede explorar su bienestar emocional. Mi objetivo es acompañarte con las herramientas necesarias para que alcances una vida más plena, equilibrada y feliz.</p>
+                        <div class="about-pills">
+                            <span><i class="ri-heart-pulse-line"></i> Salud Mental</span>
+                            <span><i class="ri-book-open-line"></i> Edu. Especial</span>
+                            <span><i class="ri-parent-line"></i> Familia</span>
+                        </div>
+                        <a href="https://www.facebook.com/evelyn.lunazamora" target="_blank" class="btn-facebook">
+                            <i class="ri-facebook-circle-fill"></i> Sigue a Evelyn en Facebook
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== CONTACT / MAP ===== -->
+            <section id="contacto" class="location section-padding bg-alt">
+                <div class="container">
+                    <div class="section-head reveal-up">
+                        <span class="section-pill">Contacto</span>
+                        <h2>Ubícanos y <span class="gradient-text">Escríbenos</span></h2>
+                        <p>Estamos en Calimaya, Estado de México. También atendemos en línea vía videollamada.</p>
+                    </div>
+                    <div class="location-grid reveal-up delay-1">
+                        <div class="map-wrap">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3767.441874097636!2d-99.61897712393635!3d19.16134138703966!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85cd8f7c4e25b12d%3A0x75dfad19fef4e4a3!2sConcepci%C3%B3n%20Coatipac%2C%2052224%20Calimaya%2C%20M%C3%A9x.!5e0!3m2!1ses-419!2smx!4v1715012000001!5m2!1ses-419!2smx"
+                                width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                                title="Ubicación Concepción Coatipac, Calimaya"></iframe>
+                        </div>
+                        <div class="contact-panel">
+                            <div class="contact-item">
+                                <div class="contact-icon"><i class="ri-map-pin-2-fill"></i></div>
+                                <div>
+                                    <h4>Dirección</h4>
+                                    <p>52224 La Concepción Coatipac, Méx.<br>Calimaya, Estado de México</p>
+                                    <a href="https://maps.app.goo.gl/BH3QuKQaFG44ovaF8" target="_blank" class="link-map"><i class="ri-external-link-line"></i> Ver en Google Maps</a>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon"><i class="ri-whatsapp-fill"></i></div>
+                                <div>
+                                    <h4>WhatsApp</h4>
+                                    <a href="https://wa.me/527201030871" target="_blank" class="phone-link">720 103 0871</a>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon"><i class="ri-video-chat-fill"></i></div>
+                                <div>
+                                    <h4>Atención en Línea</h4>
+                                    <p>Sesiones vía videollamada.<br>Agenda por WhatsApp.</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon"><i class="ri-time-fill"></i></div>
+                                <div>
+                                    <h4>Horario Clases</h4>
+                                    <p>Lun – Vie · 3:00 pm a 5:00 pm</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <div class="container footer-inner">
+                <div>
+                    <div class="logo">
+                        <div class="logo-icon"><i class="ri-mental-health-line"></i></div>
+                        <span class="logo-text">Sibelle</span>
+                    </div>
+                    <p style="color:var(--muted);margin-top:.5rem;">Tu bienestar y el de tus hijos es nuestra prioridad.</p>
+                </div>
+                <div class="footer-btns">
+                    <a href="https://www.facebook.com/evelyn.lunazamora" target="_blank" class="fbtn"><i class="ri-facebook-box-fill"></i> Facebook</a>
+                    <a href="https://wa.me/527201030871" target="_blank" class="fbtn fbtn-wa"><i class="ri-whatsapp-fill"></i> WhatsApp</a>
+                </div>
+            </div>
+            <div class="footer-bottom container">
+                <p>&copy; <span id="yr"></span> Sibelle · Evelyn Sibelle Luna Zamora · Cédulas 14336444 y 15385143 · Todos los derechos reservados.</p>
+            </div>
+        </footer>
+
+        <!-- Floating WhatsApp -->
+        <a href="https://wa.me/527201030871" class="fab-wa" target="_blank" aria-label="WhatsApp">
+            <div class="fab-ripple"></div>
+            <i class="ri-whatsapp-line"></i>
+        </a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
